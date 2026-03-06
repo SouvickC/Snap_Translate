@@ -1,0 +1,19 @@
+# Secrets & Keys
+.env
+
+# Python folders
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Distribution / Build
+dist/
+build/
+*.spec
